@@ -1,4 +1,2 @@
-# Professional v1.0
-STEP 01: 8メニューの画面遷移のみ実装。各画面は未実装と明記。機種データ、計算、保存、オフラインは次工程。Service Workerは意図的に未登録。
-GitHub Pages: 全ファイルをリポジトリのルートに配置する。
-確認: 8メニューを順に開き、ホームへ戻る。ブラウザの戻る操作も確認する。
+# Professional Ver.1.1
+STEP02: offline app shell, local settings, install icons, update check. Upload all 10 files to repository root. Default settings are placeholders (22:45, 50/50). Machine data and calculations are not implemented. Offline storage can be cleared by browser/OS. No cloud sync.
