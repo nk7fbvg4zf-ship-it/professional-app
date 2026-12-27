@@ -1,7 +1,7 @@
 'use strict';
-const CACHE='professional-new-v1.3';
+const CACHE='professional-new-v1.4';
 const ROOT=new URL('./',self.location.href);
-const FILES=['index.html','style.css?v=13','app.js?v=13','engine.js?v=13','machines.json?v=13','manifest.webmanifest','icon-192.png','icon-512.png'];
+const FILES=['index.html','style.css?v=14','app.js?v=14','engine.js?v=14','machines.json?v=14','manifest.webmanifest','icon-192.png','icon-512.png'];
 self.addEventListener('install',event=>event.waitUntil((async()=>{const c=await caches.open(CACHE);await c.addAll(FILES.map(p=>new Request(new URL(p,ROOT),{cache:'reload'})));await self.skipWaiting();})()));
 self.addEventListener('activate',event=>event.waitUntil((async()=>{for(const k of await caches.keys())if(k.startsWith('professional-new-')&&k!==CACHE)await caches.delete(k);await self.clients.claim();})()));
 self.addEventListener('fetch',event=>{const r=event.request;const u=new URL(r.url);if(r.method!=='GET'||u.origin!==ROOT.origin||!u.pathname.startsWith(ROOT.pathname))return;if(r.mode==='navigate'){event.respondWith((async()=>{const c=await caches.open(CACHE);return (await c.match(new URL('index.html',ROOT)))||fetch(r);})());return;}event.respondWith((async()=>{const c=await caches.open(CACHE);return (await c.match(r))||fetch(r);})());});
