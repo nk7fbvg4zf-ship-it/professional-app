@@ -1,3 +1,2 @@
-# Professional Ver.1.2
-STEP02: offline app shell, local settings, install icons, update check. Upload all 10 files to repository root. Default settings are placeholders (22:45, 50/50). Machine data and calculations are not implemented. Offline storage can be cleared by browser/OS. No cloud sync.
-東京喰種の3ページを追加。期待値の金額・ランキング等は未実装。設定別CZ/AT参考値とカウンター、天井残りGを実装。
+# Professional Ver.1.3
+東京喰種の概要を表・箇条書き・目次・フローに変更。端末内画像登録（IndexedDB）追加。期待値の金額は未実装。既存設定とカウンターの保存キーを維持。
