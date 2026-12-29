@@ -1,5 +1,5 @@
 'use strict';
-const CACHE='professional-new-v2.1';
+const CACHE='professional-new-v2.2';
 const ROOT=new URL('./',self.location.href);
 const FILES=['index.html','style.css?v=21','app.js?v=21','engine.js?v=21','machines.json?v=21','manifest.webmanifest','icon-192.png','icon-512.png'];
 self.addEventListener('install',event=>event.waitUntil((async()=>{const c=await caches.open(CACHE);await c.addAll(FILES.map(p=>new Request(new URL(p,ROOT),{cache:'reload'})));await self.skipWaiting();})()));
